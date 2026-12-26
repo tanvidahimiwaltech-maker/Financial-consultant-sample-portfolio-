@@ -1,0 +1,1 @@
+tailwind.config={theme:{extend:{colors:{ink:'#0B0D11',deep:'#1C212B',paper:'#F5F2EB',bull:'#0E9F6E',bear:'#D94E3A',gold:'#D4AF6A'},fontFamily:{serif:['Instrument Serif','serif'],d:['Space Grotesk','sans-serif'],sans:['Inter','sans-serif'],m:['JetBrains Mono','monospace']}}}}
